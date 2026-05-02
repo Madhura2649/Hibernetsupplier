@@ -1,0 +1,27 @@
+<!DOCTYPE hibernate-configuration PUBLIC
+"-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+<session-factory>
+
+    <!-- H2 Database -->
+    <property name="hibernate.connection.driver_class">org.h2.Driver</property>
+    <property name="hibernate.connection.url">jdbc:h2:mem:fsadendexam</property>
+    <property name="hibernate.connection.username">sa</property>
+    <property name="hibernate.connection.password"></property>
+
+    <!-- Dialect -->
+    <property name="hibernate.dialect">org.hibernate.dialect.H2Dialect</property>
+
+    <!-- Auto create table -->
+    <property name="hibernate.hbm2ddl.auto">update</property>
+
+    <!-- Show SQL -->
+    <property name="hibernate.show_sql">true</property>
+
+    <!-- Mapping -->
+    <mapping class="com.klef.fsad.exam.Supplier"/>
+
+</session-factory>
+</hibernate-configuration>
